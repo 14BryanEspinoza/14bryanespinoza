@@ -94,6 +94,8 @@ Guía turística de Nicaragua con 47 entradas repartidas en cinco secciones: tur
 
 <img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=14BryanEspinoza&theme=tokyonight" alt="Lenguaje con más commits" />
 
+<br/>
+
 <a href="https://committers.top/nicaragua">
   <img src="https://user-badge.committers.top/nicaragua/14BryanEspinoza.svg" alt="Ranking de commits públicos en Nicaragua" />
 </a>
