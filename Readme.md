@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>Español</strong> · <a href="./Readme.en.md">English</a>
+</p>
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&pause=1200&color=818CF8&center=true&vCenter=true&width=620&lines=Desarrollador+Frontend;Interfaces+r%C3%A1pidas+y+accesibles;Astro+%C2%B7+React+%C2%B7+TypeScript;Flujo+de+trabajo+potenciado+por+IA" alt="Desarrollador Frontend · Interfaces rápidas y accesibles · Flujo de trabajo potenciado por IA" />
@@ -13,7 +17,7 @@
 
 ## 👋 Sobre mí
 
-Ingeniero en Sistemas (2026) y desarrollador frontend. En 2022 empecé de forma autodidacta en desarrollo web; en 2024 completé el programa de Mentors International y en 2026 construí y desplegué mi primer sistema full-stack.
+Ingeniero en Sistemas (2026) y desarrollador frontend. En 2022 empecé de forma autodidacta en desarrollo web; en 2024 completé el programa de Mentors International y en 2026 construí y desplegué mi primer sistema full-stack. Mis primeros proyectos (2024–2025), hechos con HTML, CSS y JavaScript, están en [@Bryan14Saenz](https://github.com/Bryan14Saenz).
 
 Hoy construyo interfaces rápidas y accesibles con Astro, React, TypeScript y Tailwind CSS, con un flujo de trabajo potenciado por IA. Mi siguiente meta es profundizar en backend, bases de datos y arquitecturas para consolidarme como desarrollador Full-Stack.
 
