@@ -97,6 +97,18 @@ All 13 projects, with demo and repo, are in [**the portfolio ↗**](https://14br
 
 ---
 
+## 🤖 How I use AI
+
+I work with AI assistance (OpenCode, Antigravity, Warp) and I say so openly: I use it to speed things up, not to hand over judgment. What I automate and what I verify myself:
+
+| What I automate | What I verify myself |
+| --- | --- |
+| Component scaffolding and initial setup | That every endpoint validates with Zod and returns typed errors |
+| First drafts of tests and documentation | Real test runs with coverage thresholds, `axe-core` with zero violations and Lighthouse in CI |
+| Repetitive refactors and mechanical migrations | That lint, format, types, build and bundle budget stay green before every push |
+
+---
+
 ## 🛠️ Stack
 
 **Frontend**

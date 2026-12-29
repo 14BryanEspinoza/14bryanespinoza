@@ -97,6 +97,18 @@ Los 13 proyectos, con demo y repo, están en [**el portafolio ↗**](https://14b
 
 ---
 
+## 🤖 Cómo uso IA
+
+Trabajo con asistencia de IA (OpenCode, Antigravity, Warp) y lo digo abiertamente: la uso para acelerar, no para delegar el criterio. Lo que automatizo y lo que verifico yo:
+
+| Lo que automatizo | Lo que verifico yo |
+| --- | --- |
+| Scaffolding de componentes y configuración inicial | Que cada endpoint valide con Zod y devuelva errores tipados |
+| Primer borrador de tests y de documentación | Pruebas reales con umbrales de cobertura, `axe-core` sin violaciones y Lighthouse en CI |
+| Refactors repetitivos y migraciones mecánicas | Que lint, formato, tipos, build y presupuesto de bundle sigan en verde antes de cada push |
+
+---
+
 ## 🛠️ Stack
 
 **Frontend**
